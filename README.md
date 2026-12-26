@@ -15,7 +15,7 @@
 
 ---
 
-## 👨‍🌾 About Me
+## About Me
 
 Hello! I'm **Mohamed Adel**, an Agricultural Engineer and Demonstrator at the Department of Agricultural Engineering, Faculty of Agriculture, Ain Shams University, Egypt.
 
